@@ -98,12 +98,9 @@ Quiero expresar mi sincero agradecimiento a Turman por su contribución inicial 
 
 Si `samplerSynth` te ha sido de utilidad o simplemente te sientes generoso, considera invitarme una cerveza. ¡Salud! :beers:<br/>
 <a href="https://www.paypal.com/donate/?business=T8UBSMVJ2QT9Y&no_recurring=0&item_name=%C2%A1Gracias+por+tu+apoyo%21%0ATu+donaci%C3%B3n+es+de+gran+ayuda+y+es+un+incentivo+para+seguir+mejorando.&currency_code=USD"><img src="https://www.paypalobjects.com/digitalassets/c/website/marketing/latam/mx/accept-payments-online/icons/img_btn-donate2x.png" height="80"></a><br/>
-**tambien podrias considerar darle una ⭐ al repositorio**. Es una gran forma de apoyar el proyecto y ayuda a que otros desarrolladores de la comunidad puedan encontrarlo.
+**Tambien podrias considerar darle una ⭐ al repositorio**. Es una gran forma de apoyar el proyecto y ayuda a que otros desarrolladores de la comunidad puedan encontrarlo.
 
 ## ✍🏼Autor
 Desarrollado y mantenido por **Holman Buenaventura**.
 
 #### **[[SPANISH]](#english)** 
-
-src="https://www.paypalobjects.com/digitalassets/c/website/marketing/latam/mx/accept-payments-online/icons/img_btn-donate2x.png" height="80"></a><br/>
-If you have made a donation, please write me an email and I will send you a slightly optimized and fully commented version, in addition to quickly receiving any additional updates or improvements I make to the library. Your support is invaluable!
