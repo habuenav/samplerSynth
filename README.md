@@ -43,8 +43,6 @@ Crea proyectos de audio con ESP32. Carga y reproduce muestras de audio, ofrece f
    
 *Alternativamente, puedes extraer el contenido del archivo ZIP directamente dentro de la carpeta `libraries` de tu directorio de trabajo de Arduino.*
 
-> **Nota:** Asegúrate de tener instalada la librería gráfica que vayas a utilizar (**U8g2** o **Adafruit_GFX_Library**).
-
 ## 🎯API
 
 * <b>initSynth(bck, ws, data):</b> Inicializa el sintetizador y configura los pines para la comunicación I2S.
