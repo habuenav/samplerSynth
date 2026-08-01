@@ -13,7 +13,7 @@ Crea proyectos de audio con ESP32. Carga y reproduce muestras de audio, ofrece f
 * <b>Control de Volumen:</b> Volumen general y Ajuste dinámico del volumen de las notas. (Velocity)
 * <b>Salida I2S:</b> Utiliza el periférico I2S del ESP32 y un DAC externo (ej: MAX98357).
 * <b>Salida PWM:</b> Usa PWM como salida de audio de 10Bit, adaptado del proyecto ESP32Synth de [Danilo Gabriel](https://github.com/danilogcrf2-oss/ESP32Synth#7-the-power-of-smode_pwm-ledc-bare-metal-audio).
-* <b>Salida Bluetooth (opcional):</b>Permite reproducir el audio en un parlante bluetooh previamente enlazado (opción solo disponible en el ESP32 Clásico).
+* <b>Salida Bluetooth (opcional):</b>Permite reproducir el audio en un parlante bluetooh previamente enlazado (solo ESP32 Clásico).
 * <b>Fácil de Usar:</b> Código simple basado en funciones. 
 * <b>Eficiente:</b> Todo el código se ha refactorizado en torno a operaciones de punto fijo, permitiendo alcanzar una alta eficiencia, inspirado de ESP32Synth de [Danilo Gabriel](https://github.com/danilogcrf2-oss/ESP32Synth).
 * <b>Dependencias:</b> Librería LittleFS, librería [MIDI](https://github.com/habuenav/midiRead) opcional (usada en el ejemplo rtMidiIn), librería [ESP32_A2DP_Source](https://github.com/schreibfaul1/ESP32_A2DP_Source) de Wolle.
