@@ -15,7 +15,7 @@ Crea proyectos de audio con ESP32. Carga y reproduce muestras de audio, ofrece f
 * <b>Salida PWM:</b> Usa PWM como salida de audio de 10Bit, adaptado del proyecto ESP32Synth de [Danilo Gabriel](https://github.com/danilogcrf2-oss/ESP32Synth#7-the-power-of-smode_pwm-ledc-bare-metal-audio).
 * <b>Salida Bluetooth (opcional):</b>Permite reproducir el audio en un parlante bluetooh previamente enlazado (solo ESP32 Clásico).
 * <b>Fácil de Usar:</b> Código simple basado en funciones. 
-* <b>Eficiente:</b> Código refactorizado en torno a operaciones de punto fijo, alcanzando una alta eficiencia, inspirado de ESP32Synth de [Danilo Gabriel](https://github.com/danilogcrf2-oss/ESP32Synth).
+* <b>Eficiente:</b> Código refactorizado en torno a operaciones de punto fijo, para maxima eficiencia, inspirado de ESP32Synth de [Danilo Gabriel](https://github.com/danilogcrf2-oss/ESP32Synth).
 * <b>Dependencias:</b> Librería LittleFS, librería [MIDI](https://github.com/habuenav/midiRead) opcional (usada en el ejemplo rtMidiIn), librería [ESP32_A2DP_Source](https://github.com/schreibfaul1/ESP32_A2DP_Source) de Wolle.
 * <b>Filtros:</b> Paso bajo para mejorar la calidad de sonido de en notas altas.
 * <b>Interpolación cubica:</b> Interpolación cubica Hermite de 4 puntos simplificada, para mejorar la calidad del sonido sin sacrificar rendimiento.
